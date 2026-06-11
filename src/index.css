@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  /* Backgrounds — warm cream */
+  --color-cream-50: #fffdfb;
+  --color-cream-100: #fbf5f0;
+  --color-cream-200: #f0e4dc;
+  --color-cream-300: #e5d2c5;
+
+  /* Text — deep plum */
+  --color-plum-900: #2b2024;
+  --color-plum-800: #3d2e33;
+  --color-plum-600: #6e5860;
+  --color-plum-400: #a88d94;
+
+  /* Accents — rose */
+  --color-rose-300: #f4d4dc;
+  --color-rose-400: #e8aec0;
+  --color-rose-500: #d687a0;
+
+  /* Accents — gold */
+  --color-gold-400: #d9b97d;
+  --color-gold-500: #c49a5c;
+
+  /* Fonts */
+  --font-display: "Playfair Display", "Georgia", serif;
+  --font-sans: "Poppins", "Inter", sans-serif;
+
+  /* Animations */
+  --animate-fade-up: fade-up 0.6s ease-out forwards;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-50 text-plum-800 font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-plum-900;
+  }
+
+  ::selection {
+    @apply bg-rose-300 text-plum-900;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-rose-400;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .container-px {
+    @apply px-6 sm:px-8 lg:px-12;
+  }
+}
