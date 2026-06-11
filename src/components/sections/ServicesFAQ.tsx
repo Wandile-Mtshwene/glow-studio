@@ -7,7 +7,7 @@ const faqItems = [
   {
     question: 'Do I need to book in advance, or can I walk in?',
     answer:
-      'We recommend booking ahead, especially for colour, lash, and spa treatments — these need a dedicated time slot. Walk-ins are welcome for quick services like manicures when a chair is free, but booking online or via WhatsApp guarantees your spot.',
+      'We recommend booking ahead, especially for colour, lash, and spa treatments, as these need a dedicated time slot. Walk-ins are welcome for quick services like manicures when a chair is free, but booking online or via WhatsApp guarantees your spot.',
   },
   {
     question: 'What is your cancellation policy?',
@@ -22,7 +22,7 @@ const faqItems = [
   {
     question: 'Do you offer gift vouchers?',
     answer:
-      'Yes — gift vouchers are available for any treatment or a custom amount, and make a lovely gift. Message us on WhatsApp or visit the salon and our team will set one up for you.',
+      'Yes, gift vouchers are available for any treatment or a custom amount, and make a lovely gift. Message us on WhatsApp or visit the salon and our team will set one up for you.',
   },
   {
     question: 'How should I prepare for a colour or chemical treatment?',
@@ -32,7 +32,7 @@ const faqItems = [
   {
     question: 'Is parking available at the salon?',
     answer:
-      'Yes, free, secure on-site parking is available right outside the salon on Bryanston Drive — just steps from our front door.',
+      'Yes, free, secure on-site parking is available right outside the salon on Bryanston Drive, just steps from our front door.',
   },
 ]
 

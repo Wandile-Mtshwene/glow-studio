@@ -28,7 +28,7 @@ const milestones = [
     year: `${business.founded + 7}`,
     title: 'A Premium Studio Refresh',
     description:
-      'The space gets a full redesign — soft, calming interiors built for relaxation from the moment you walk in.',
+      'The space gets a full redesign, with soft, calming interiors built for relaxation from the moment you walk in.',
   },
   {
     year: `${currentYear}`,

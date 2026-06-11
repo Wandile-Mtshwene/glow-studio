@@ -12,7 +12,7 @@ export default function AboutShopGallery() {
         <SectionHeading
           eyebrow="The Studio"
           title="A Space Designed To Slow You Down"
-          description="Soft textures, warm light, and a calm atmosphere — the studio is part of the experience."
+          description="Soft textures, warm light, and a calm atmosphere: the studio is part of the experience."
         />
         <div className="mt-16 grid gap-4 md:grid-cols-3">
           {studioImages.map((image, i) => (

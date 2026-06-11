@@ -15,13 +15,13 @@ export default function AboutPage() {
     <>
       <SEO
         title="About Us"
-        description="Meet the Glow Studio team and learn our story — a premium hair and beauty salon in Bryanston, Sandton."
+        description="Meet the Glow Studio team and learn our story, a premium hair and beauty salon in Bryanston, Sandton."
         path="/about"
       />
       <PageHeader
         eyebrow="Our Story"
         title="A Decade Of Helping You Glow"
-        description="From a single chair to a full team of specialists — this is the story, the people, and the philosophy behind Glow Studio."
+        description="From a single chair to a full team of specialists: this is the story, the people, and the philosophy behind Glow Studio."
         image={headerImage}
       />
       <AboutStory />

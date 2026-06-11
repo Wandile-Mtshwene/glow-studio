@@ -24,7 +24,7 @@ export default function CTABanner() {
               Ready To Glow?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-balance text-cream-200/80">
-              Book online in under a minute or message us directly on WhatsApp — we can&rsquo;t
+              Book online in under a minute, or message us directly on WhatsApp. We can&rsquo;t
               wait to welcome you.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">

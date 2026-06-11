@@ -13,7 +13,7 @@ export default function HomePage() {
     <>
       <SEO
         title="Premium Hair & Beauty Salon in Bryanston"
-        description="Glow Studio is a premium hair and beauty salon in Bryanston, Sandton — offering hair, nails, skincare, lashes & brows, and spa treatments. Book online or via WhatsApp."
+        description="Glow Studio is a premium hair and beauty salon in Bryanston, Sandton, with hair, nails, skincare, lashes & brows, and spa treatments. Book online or via WhatsApp."
         path="/"
       />
       <Hero />

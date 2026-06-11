@@ -20,7 +20,7 @@ const features = [
     icon: Award,
     title: '10 Years of Excellence',
     description:
-      'Trusted by clients across Sandton since 2016 — built one glow at a time.',
+      'Trusted by clients across Sandton since 2016, built one glow at a time.',
   },
   {
     icon: Leaf,
@@ -37,7 +37,7 @@ export default function WhyChooseUs() {
         <SectionHeading
           eyebrow="Why Glow Studio"
           title="Where Beauty Meets Care"
-          description="Every visit is about more than a treatment — it's about leaving feeling renewed."
+          description="Every visit is about more than a treatment. It's about leaving feeling renewed."
         />
         <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {features.map((feature, i) => (

@@ -5,7 +5,7 @@ export const business: BusinessInfo = {
   shortName: 'Glow Studio',
   tagline: 'Reveal Your Natural Radiance',
   description:
-    'Glow Studio is a premium hair and beauty salon in Bryanston, Sandton — offering expert hair styling, nail artistry, skincare, lashes & brows, and spa treatments in a calm, elegant space. Book online or via WhatsApp.',
+    'Glow Studio is a premium hair and beauty salon in Bryanston, Sandton, offering expert hair styling, nail artistry, skincare, lashes & brows, and spa treatments in a calm, elegant space. Book online or via WhatsApp.',
   founded: 2016,
   phone: '+27 71 234 8800',
   phoneClean: '+27712348800',

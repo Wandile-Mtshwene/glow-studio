@@ -12,7 +12,7 @@ export default function AboutTeam() {
         <SectionHeading
           eyebrow="The Team"
           title="Meet The Glow Studio Team"
-          description="Five specialists, one shared mission — helping you look and feel your absolute best."
+          description="Five specialists, one shared mission: helping you look and feel your absolute best."
         />
 
         <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">

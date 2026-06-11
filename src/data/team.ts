@@ -51,7 +51,7 @@ export const team: TeamMember[] = [
     role: 'Lash & Brow Specialist',
     specialty: 'Lash Extensions & Brow Lamination',
     experienceYears: 5,
-    bio: 'Chloe is obsessed with the details — from natural-looking lash sets to perfectly laminated brows that frame your face.',
+    bio: 'Chloe is obsessed with the details, from natural-looking lash sets to perfectly laminated brows that frame your face.',
     image:
       'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=800&auto=format&fit=crop',
     instagram: '@chloe.lashes',

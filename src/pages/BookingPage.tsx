@@ -9,13 +9,13 @@ export default function BookingPage() {
     <>
       <SEO
         title="Book an Appointment"
-        description="Book your appointment at Glow Studio online or via WhatsApp — hair, nails, skincare, lashes & brows, and spa treatments in Bryanston, Sandton."
+        description="Book your appointment at Glow Studio online or via WhatsApp for hair, nails, skincare, lashes & brows, and spa treatments in Bryanston, Sandton."
         path="/booking"
       />
       <PageHeader
         eyebrow="Booking"
         title="Reserve Your Spot"
-        description="Choose your service, stylist, and time — we'll confirm your appointment shortly after."
+        description="Choose your service, stylist, and time, and we'll confirm your appointment shortly after."
       />
 
       <section className="pb-16 sm:pb-20">

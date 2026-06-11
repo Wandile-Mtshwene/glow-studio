@@ -101,7 +101,7 @@ export const services: Service[] = [
     id: 'express-glow-facial',
     category: 'Skincare',
     name: 'Express Glow Facial',
-    description: 'A quick refresh treatment for instant radiance — perfect before an event.',
+    description: 'A quick refresh treatment for instant radiance, perfect before an event.',
     duration: '30 min',
     price: 380,
   },

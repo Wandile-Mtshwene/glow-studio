@@ -10,13 +10,13 @@ export default function ContactPage() {
     <>
       <SEO
         title="Contact Us"
-        description="Get in touch with Glow Studio in Bryanston, Sandton — opening hours, location, and contact details."
+        description="Get in touch with Glow Studio in Bryanston, Sandton, for opening hours, location, and contact details."
         path="/contact"
       />
       <PageHeader
         eyebrow="Contact"
         title="Get In Touch"
-        description="Questions, special requests, or just want to say hi? We'd love to hear from you — we usually reply within the hour."
+        description="Questions, special requests, or just want to say hi? We'd love to hear from you, and we usually reply within the hour."
       />
       <section className="pb-24">
         <Container>

@@ -57,7 +57,7 @@ export default function ContactForm() {
             <CheckCircle className="h-16 w-16 text-rose-500" aria-hidden="true" />
             <h2 className="mt-6 text-3xl sm:text-4xl">Message Sent!</h2>
             <p className="mt-3 max-w-md text-plum-600">
-              Thanks — we&apos;ll be in touch shortly!
+              Thanks, we&apos;ll be in touch shortly!
             </p>
             <Button
               type="button"

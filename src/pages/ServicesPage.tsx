@@ -16,7 +16,7 @@ export default function ServicesPage() {
       <PageHeader
         eyebrow="Services & Pricing"
         title="Our Treatment Menu"
-        description="Premium hair, beauty, and spa services tailored to you — every price is upfront, with no surprises at checkout."
+        description="Premium hair, beauty, and spa services tailored to you, with every price upfront and no surprises at checkout."
         image="https://images.unsplash.com/photo-1470259078422-826894b933aa?q=80&w=2000&auto=format&fit=crop"
       />
       <ServicesPricing />
